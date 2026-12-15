@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-13)
+## Unreleased (2026-12-15)
 
 <section class="issues">
 
@@ -24,6 +24,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`7d0f7f6`](https://github.com/stdlib-js/stdlib/commit/7d0f7f65b4e618b3c0f572bf0c8cc1b621664cc1) - **docs:** add `Notes` section [(#17510)](https://github.com/stdlib-js/stdlib/pull/17510) _(by Philipp Burckhardt)_
 -   [`32dd475`](https://github.com/stdlib-js/stdlib/commit/32dd4754ee68cfd72111b4f2773133b162e465d3) - **chore:** clean-up [(#15900)](https://github.com/stdlib-js/stdlib/pull/15900) _(by Philipp Burckhardt)_
 -   [`dffacef`](https://github.com/stdlib-js/stdlib/commit/dffacef15d8e51612737d3de18021cecab466ccf) - **chore:** fix JavaScript lint error [(#14953)](https://github.com/stdlib-js/stdlib/pull/14953) _(by wofiporia)_
 -   [`e25377a`](https://github.com/stdlib-js/stdlib/commit/e25377ad84f82175e4d388f209c3fe4e77a53b54) - **chore:** fix JavaScript lint errors [(#13259)](https://github.com/stdlib-js/stdlib/pull/13259) _(by Ujjwal Verma, Athan Reines)_
