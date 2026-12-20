@@ -4,15 +4,15 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-20)
 
 <section class="issues">
 
 ### Closed Issues
 
-A total of 4 issues were closed in this release:
+A total of 5 issues were closed in this release:
 
-[#13070](https://github.com/stdlib-js/stdlib/issues/13070), [#13252](https://github.com/stdlib-js/stdlib/issues/13252), [#13273](https://github.com/stdlib-js/stdlib/issues/13273), [#14949](https://github.com/stdlib-js/stdlib/issues/14949)
+[#13070](https://github.com/stdlib-js/stdlib/issues/13070), [#13252](https://github.com/stdlib-js/stdlib/issues/13252), [#13273](https://github.com/stdlib-js/stdlib/issues/13273), [#14949](https://github.com/stdlib-js/stdlib/issues/14949), [#17167](https://github.com/stdlib-js/stdlib/issues/17167)
 
 </section>
 
@@ -24,6 +24,7 @@ A total of 4 issues were closed in this release:
 
 <details>
 
+-   [`254eebd`](https://github.com/stdlib-js/stdlib/commit/254eebd4e47e2f4ebeafde029967ed68a1727cc1) - **chore:** fix JavaScript lint errors [(#17168)](https://github.com/stdlib-js/stdlib/pull/17168) _(by Ryan Panda, Athan Reines)_
 -   [`7d0f7f6`](https://github.com/stdlib-js/stdlib/commit/7d0f7f65b4e618b3c0f572bf0c8cc1b621664cc1) - **docs:** add `Notes` section [(#17510)](https://github.com/stdlib-js/stdlib/pull/17510) _(by Philipp Burckhardt)_
 -   [`32dd475`](https://github.com/stdlib-js/stdlib/commit/32dd4754ee68cfd72111b4f2773133b162e465d3) - **chore:** clean-up [(#15900)](https://github.com/stdlib-js/stdlib/pull/15900) _(by Philipp Burckhardt)_
 -   [`dffacef`](https://github.com/stdlib-js/stdlib/commit/dffacef15d8e51612737d3de18021cecab466ccf) - **chore:** fix JavaScript lint error [(#14953)](https://github.com/stdlib-js/stdlib/pull/14953) _(by wofiporia)_
@@ -44,11 +45,12 @@ A total of 4 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Akanksha Kumari
 -   Athan Reines
 -   Philipp Burckhardt
+-   Ryan Panda
 -   TrivCodez
 -   Ujjwal Verma
 -   wofiporia
